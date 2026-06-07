@@ -1,3 +1,4 @@
+
 ## MY name is debmalya😊. 
 Welcome to my profile.
 
@@ -10,7 +11,7 @@ Here are some ideas to get you started:
 - 👯 I’m notmlooking to collaborate.
 - 🤔 I’m looking for help with my ai&ml.
 - 💬 Ask me about my journey.
-- 📫 How to reach me: emil=db0668191@gmail.com
+- 📫 How to reach me: email=db0668191@gmail.com
 - 😄 Pronouns: him
 - ⚡ Fun fact: i am still learning😂.
 -->
