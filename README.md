@@ -6,7 +6,7 @@ Welcome to my profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on bank managemnet project.
+- 🔭 I’m currently working on ai ml.
 - 🌱 I’m currently learning python.
 - 👯 I’m notmlooking to collaborate.
 - 🤔 I’m looking for help with my ai&ml.
